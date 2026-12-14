@@ -1,4 +1,4 @@
-# Assignment-2 – Data Cleaning and Transformation
+– Data Cleaning and Transformation
 
 ## Project Overview
 This assignment focuses on cleaning and transforming a product dataset using Microsoft Excel. The main objective is to improve data quality, consistency, and readability.
